@@ -1,0 +1,1 @@
+This Wiki-page will describe our project working on platooning of three model trucks.
